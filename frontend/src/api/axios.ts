@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: '/api',
+  baseURL: 'https://interviewforge-ai-o6kq.onrender.com',
   headers: { 'Content-Type': 'application/json' },
 });
 
